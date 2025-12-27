@@ -1,0 +1,7 @@
+{
+  "name": "Suno AI Companion",
+  "description": "An all-in-one assistant for Suno AI creators featuring lyrics editing with Hiragana conversion, style prompt generation, world visualization, and creative chat assistance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
